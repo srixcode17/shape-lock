@@ -88,3 +88,20 @@ Reproduce the pattern(s) shown in the right-side **TARGET PATTERN / TARGET PATTE
 - `style.css` — Responsive 16:9 canvas centering and outer backdrop styling
 - `game.js` — Game loop, rendering, levels, Sentinel hazard, scoring, timer, and input handling
 - `README.md` — Project documentation
+- ## Project Documentation Index
+
+This section provides quick access to the supporting documentation for G0008 – Shape Lock.
+
+- [Controls Guide](CONTROLS.md)
+- [Gameplay Guide](GAMEPLAY.md)
+- [Scoring System](SCORING.md)
+- [Level Design](LEVELS.md)
+- [Testing Guide](TESTING.md)
+- [Technology Stack](TECHNOLOGY.md)
+- [Project Structure](PROJECT_STRUCTURE.md)
+- [Troubleshooting Guide](TROUBLESHOOTING.md)
+- [Achievement System](ACHIEVEMENTS.md)
+- [Game Rules](GAME_RULES.md)
+- [Changelog](CHANGELOG.md)
+- [Installation Guide](INSTALLATION.md)
+- [Contribution Guide](CONTRIBUTING.md)
